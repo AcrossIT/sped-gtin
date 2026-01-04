@@ -1,0 +1,82 @@
+{
+    "name": "acrossit/sped-gtin",
+    "type": "library",
+    "description": "Fork of sped-gtin with PHP 8.x compatibility and CSV prefix table. Classes for validation of GTIN codes.",
+    "keywords": [
+        "nfe",
+        "nfce",
+        "sped",
+        "nfephp",
+        "gtin",
+        "php8"
+    ],
+    "homepage": "https://github.com/AcrossIT/sped-gtin",
+    "license": [
+        "LGPL-3.0-or-later",
+        "GPL-3.0-or-later",
+        "MIT"
+    ],
+    "authors": [
+        {
+            "name": "Roberto L. Machado",
+            "email": "linux.rlm@gmail.com.br",
+            "homepage": "https://github.com/nfephp-org",
+            "role": "Original Developer"
+        },
+        {
+            "name": "Gustavo Lidani",
+            "email": "lidanig0@gmail.com",
+            "homepage": "https://github.com/lidani",
+            "role": "Developer"
+        },
+        {
+            "name": "Comunidade NFePHP",
+            "homepage": "https://github.com/nfephp-org/sped-gtin/graphs/contributors"
+        },
+        {
+            "name": "AcrossIT",
+            "homepage": "https://github.com/AcrossIT",
+            "role": "Fork Maintainer - PHP 8.x Compatibility"
+        }
+    ],
+    "require": {
+        "php": ">= 7.4",
+        "ext-dom": "*",
+        "ext-curl": "*",
+        "ext-openssl": "*",
+        "ext-soap": "*",
+        "ext-json": "*",
+        "ext-simplexml": "*",
+        "ext-libxml": "*",
+        "acrossit/sped-common": "dev-main"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "dev-master",
+        "phpunit/phpunit": "^9.3",
+        "scrutinizer/ocular": "^1.8",
+        "phpstan/phpstan": "^1.4",
+        "phpcompatibility/php-compatibility": "^9.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "NFePHP\\Gtin\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NFePHP\\Gtin\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit -c phpunit.xml.dist",
+        "phpcbf": "vendor/bin/phpcbf src/ tests/",
+        "phpcs": "vendor/bin/phpcs src/ tests/",
+        "stan": "vendor/bin/phpstan analyse src/ tests/"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.1.x-dev"
+        }
+    },
+    "minimum-stability": "stable"
+}
